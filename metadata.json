@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Sri Prathibha Vidhyanikentan",
+  "description": "An elite educational institution with 20+ years of academic excellence, interactive digital classrooms, world-class science labs, and comprehensive sports campus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
